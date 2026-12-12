@@ -1,0 +1,38 @@
+{
+  "name": "ekmangtm",
+  "description": "Free Claude skills by Ana Ekman (EkmanGTM) for sales, partner and go-to-market teams: PR pitching, LinkedIn writing, video research and channel sales.",
+  "owner": { "name": "Ana Ekman", "url": "https://github.com/AnaEkman" },
+  "plugins": [
+    {
+      "name": "channel-sales-skills",
+      "source": { "source": "github", "repo": "AnaEkman/channel-sales-skills" },
+      "description": "Follow-ups for the customer, partner and vendor after every call, and an enablement kit for each new reseller, VAR or MSP partner. Adapted from Sales Skills by Mutiny.",
+      "category": "Channel and partner sales",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "pr-pitch-desk",
+      "source": { "source": "github", "repo": "AnaEkman/pr-pitch-desk" },
+      "description": "Pitch articles, op-eds and expert quotes to publications: finds angles, checks outlet rules, fact-checks and tracks pitches. You write the pitch and you press send.",
+      "category": "PR and thought leadership",
+      "author": { "name": "Ana Ekman" },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "linkedin-like-ana",
+      "source": { "source": "github", "repo": "AnaEkman/linkedin-like-ana" },
+      "description": "Write LinkedIn posts and articles that sound like a real person and that AI search tools can find and cite.",
+      "category": "PR and thought leadership",
+      "author": { "name": "Ana Ekman" },
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "watch-video",
+      "source": { "source": "github", "repo": "AnaEkman/watch-video" },
+      "description": "Let Claude watch a TikTok, Instagram, YouTube or X video from a link, and research what is breaking out for a creator or topic. Free and local.",
+      "category": "Research",
+      "author": { "name": "Ana Ekman" },
+      "license": "Apache-2.0"
+    }
+  ]
+}
